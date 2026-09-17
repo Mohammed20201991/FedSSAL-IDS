@@ -1,0 +1,7 @@
+comparison,n,delta_pp,p_value
+fedssal-entropy_al,10,0.8566512596,0.083984375
+fedssal-balanced_al,10,-0.4911824392,0.048828125
+fedssal-ssl,10,4.4253419209,0.001953125
+fedssal-ssl_entropy,10,0.8703045810,0.02734375
+fedssal-random_al,10,1.0222730834,0.10546875
+fedssal-fedavg_full,10,-8.5502096741,0.001953125

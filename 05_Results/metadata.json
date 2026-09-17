@@ -1,0 +1,18 @@
+{
+  "edge_raw": 157800,
+  "edge_duplicates_removed": 814,
+  "edge_clean_rows": 156986,
+  "edge_features": 31,
+  "edge_classes": 15,
+  "rounds": 15,
+  "seeds": [42,123,777,2024,31415,2718,1618,8675,9001,1103],
+  "local_epochs": 2,
+  "initial_labels": 0.2,
+  "query_per_round": 0.02,
+  "learner": "NumPy MLP 128-64 ReLU Adam",
+  "ton_raw": 211043,
+  "ton_duplicates_removed": 20569,
+  "ton_clean_rows": 190474,
+  "ton_features": 18,
+  "ton_classes": 10
+}
